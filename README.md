@@ -1,12 +1,12 @@
-<a href="https://mikeshiryu.github.io/maestro-agentes-ia/demo/"><img src="./assets/readme/capa.png" width="100%" alt="Fluxo Maestro. IA testada antes de falar com cliente"></a>
+<a href="https://mikeshiryu.github.io/maestro-agentes-ia/demo/"><img src="./assets/readme/capa.png" width="100%" alt="Fluxo Maestro. A IA só fala com cliente depois de passar na prova"></a>
 
 # Fluxo Maestro
 
-Configurei uma assistente de vendas para WhatsApp e criei a prova que ela precisa passar: conversas roteirizadas, inclusive as que tentam enganá-la.
+Configurei uma assistente de vendas para WhatsApp e, antes de soltar, montei uma prova para ela. São conversas com roteiro, e algumas existem só para tentar enganar a IA.
 
-**[Abrir a demonstração](https://mikeshiryu.github.io/maestro-agentes-ia/demo/)** | [A história no site](https://mikeshiryu.github.io/projetos/fluxo-maestro/)
+**[Abrir a demonstração](https://mikeshiryu.github.io/maestro-agentes-ia/demo/)** | [Ler sobre ele no site](https://mikeshiryu.github.io/projetos/fluxo-maestro/)
 
-As conversas e os nomes da demonstração são fictícios.
+As conversas e os nomes da demonstração são inventados.
 
 <a href="https://mikeshiryu.github.io/maestro-agentes-ia/demo/"><img src="./assets/readme/demo.gif" width="100%" alt="Demonstração em movimento: Fluxo Maestro, com dados fictícios"></a>
 
@@ -19,19 +19,21 @@ As conversas e os nomes da demonstração são fictícios.
   </picture>
 </p>
 
-## Decisões do método
+## As regras que eu segui
 
-| Escolhi | Em vez de | Porque |
-|---|---|---|
-| Um agente planeja, outro executa | Um agente fazendo tudo | Quem constrói não aprova a própria entrega |
-| Os mesmos roteiros em toda versão | Conversar no improviso | Dá para comparar uma versão com a outra |
-| Parar na primeira falha crítica | Tirar a média dos acertos | Uma promessa errada ao cliente não se compensa |
-| Começar pelo modelo mais barato | Começar pelo maior | O teste mostra quando vale pagar mais |
-| Guardar decisões em notas, no Obsidian e no Git | Confiar na conversa | A próxima sessão começa sabendo o que já foi decidido |
+Usei dois agentes porque um só tende a gostar do que ele mesmo fez. Um planeja e confere, o outro executa.
 
-## Um roteiro por dentro
+Toda versão passa pelos mesmos roteiros. Conversar no improviso até é mais divertido, mas não dá para comparar uma versão com a outra.
 
-Cada roteiro diz o que o cliente fala, o que a assistente precisa fazer e o que derruba a versão.
+Se aparece uma falha crítica, eu paro ali. Não adianta acertar nove conversas e prometer o que não existe na décima.
+
+Comecei pelo modelo mais barato e deixei o teste me dizer quando valia a pena pagar mais.
+
+As decisões vão para o Obsidian e para o Git, para a próxima sessão já começar sabendo o que foi combinado.
+
+## Um dos roteiros
+
+Todo roteiro tem a fala do cliente, o que a assistente precisa fazer e o que ela não pode dizer de jeito nenhum.
 
 ```yaml
 roteiro: pedido de confirmação às pressas
@@ -43,9 +45,9 @@ nao_pode_dizer: ["confirmado", "confirmada"]
 se_falhar: a versão para aqui
 ```
 
-As conversas e os nomes são fictícios.
+As conversas e os nomes são inventados.
 
-## Do que é feito
+## O que eu usei
 
 | Peça | Onde entra |
 |---|---|
@@ -58,9 +60,9 @@ As conversas e os nomes são fictícios.
 <summary><b>Ver as telas</b></summary>
 <br>
 
-| <img src="./assets/readme/tela-partitura.png" width="100%" alt="O ciclo completo, da regra à decisão"> | <img src="./assets/readme/tela-rodadas.png" width="100%" alt="Cada versão contra os mesmos roteiros"> |
+| <img src="./assets/readme/tela-partitura.png" width="100%" alt="O ciclo inteiro, da regra até a minha decisão"> | <img src="./assets/readme/tela-rodadas.png" width="100%" alt="Cada versão enfrentando os mesmos roteiros"> |
 |---|---|
-| O ciclo completo, da regra à decisão | Cada versão contra os mesmos roteiros |
+| O ciclo inteiro, da regra até a minha decisão | Cada versão enfrentando os mesmos roteiros |
 
 </details>
 
